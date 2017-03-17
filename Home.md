@@ -6,3 +6,11 @@ Esse software irá ajudar a automatizar e organizar os processos da empresa, imp
 O Software será utilizado em plataforma web, sendo acessível aos funcionários e pacientes, sempre disponível para o uso de suas funcionalidades. O software irá ajudar em muito com o problema de lotação da clínica, fazendo com que quase somente pacientes que tem consulta marcada circulem pela clínica, vai unificar diversos setores em um sistema só trazendo mais organização a tudo, além de facilitar muito a vida dos pacientes que poderão marcar consultas a distância.
 
 O Software será em plataforma web, onde os usuários de acordo com sua função irão realizar diferentes ações no sistema, como marcar consulta, atender consulta, controlar estoque, controlar pagamentos ou contas a pagar.
+
+2.
+Os atores do sistema de gerenciamento de clínica odontológica são: Paciente, Atendente, Financeiro, Estoque, Doutor.
+(NAO SEI CONTINUAR ESSA :( )
+
+**Aretafos**
+Visão Geral:
+![](C:\Users\i402178\Desktop\visao geral.PNG)
