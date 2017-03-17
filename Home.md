@@ -1,1 +1,8 @@
-Welcome to the clinicaondonto wiki!
+1:
+O Sistema de Gerenciamento de Clínica odontológica atende os Pacientes, que o utilizarão para marcar consultas e gerenciar seus agendamentos, os atendentes que irão marcar consultas para quem for pessoalmente ao consultório. Também atenderá os doutores que poderão checar suas consultas, o financeiro que manterá o “contas a pagar” e o estoquista que vai por sua vez gerenciar o estoque usando a ferramenta.
+
+Esse software irá ajudar a automatizar e organizar os processos da empresa, impedindo que erros de marcação de horário ocorram, permitindo que pacientes não precisem ir até a clínica para marcar consultas, irá ajudar o financeiro a organizar as contas e pagamentos. O estoque terá maior controle de seus produtos e os médicos poderão organizar melhor seu tempo de acorda com as consultas que tem.
+
+O Software será utilizado em plataforma web, sendo acessível aos funcionários e pacientes, sempre disponível para o uso de suas funcionalidades. O software irá ajudar em muito com o problema de lotação da clínica, fazendo com que quase somente pacientes que tem consulta marcada circulem pela clínica, vai unificar diversos setores em um sistema só trazendo mais organização a tudo, além de facilitar muito a vida dos pacientes que poderão marcar consultas a distância.
+
+O Software será em plataforma web, onde os usuários de acordo com sua função irão realizar diferentes ações no sistema, como marcar consulta, atender consulta, controlar estoque, controlar pagamentos ou contas a pagar.
