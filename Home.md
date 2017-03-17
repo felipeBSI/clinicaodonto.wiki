@@ -13,4 +13,4 @@ Os atores do sistema de gerenciamento de clínica odontológica são: Paciente, 
 
 **Aretafos**
 Visão Geral:
-![](C:\Users\i402178\Desktop\visao geral.PNG)
+![](http://pixady.com/image/mek/)
