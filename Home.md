@@ -8,8 +8,7 @@ O Software será utilizado em plataforma web, sendo acessível aos funcionários
 O Software será em plataforma web, onde os usuários de acordo com sua função irão realizar diferentes ações no sistema, como marcar consulta, atender consulta, controlar estoque, controlar pagamentos ou contas a pagar.
 
 2.
-Os atores do sistema de gerenciamento de clínica odontológica são: Paciente, Atendente, Financeiro, Estoque, Doutor.
-(NAO SEI CONTINUAR ESSA :( )
+Como descrito anteriormente, o sistema de gerenciamento da clinica odontológica será útil para facilitar na organização e agendamentos de consultas, controle dos agendamentos e também em uma distribuição melhor de consultas para os pacientes de acordo com a disponibilidade do doutor. Os usuários beneficiados pelo sistema serão: paciente, atendente, doutor, pessoa responsável pelo controle financeiro e também o departamento de estoque, responsável pelo estoque de produtos e materiais da clinica.
 
 **Aretafos**
 Visão Geral:
