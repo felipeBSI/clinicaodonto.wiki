@@ -13,4 +13,18 @@ Os atores do sistema de gerenciamento de clínica odontológica são: Paciente, 
 
 **Aretafos**
 Visão Geral:
+
 ![](http://img.pixady.com/2017/03/266825_visao_geral_460x420.png)
+
+
+3.
+Diagrama de Classes mostrando todas as classes que compões o domínio de informação do sistema:
+![](http://img.pixady.com/2017/03/514807_diagrama_de_classes_460x493.png)
+
+Diagrama Controller:
+
+![](http://img.pixady.com/2017/03/959477_controller_460x275.png)
+
+Diagrama DAO:
+
+![](http://img.pixady.com/2017/03/987611_dao_460x319.png)
