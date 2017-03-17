@@ -17,7 +17,7 @@ Visão Geral:
 ![](http://img.pixady.com/2017/03/266825_visao_geral_460x420.png)
 
 
-3.
+3.(Os diagramas "respondem" todos os tópicos)
 Diagrama de Classes mostrando todas as classes que compões o domínio de informação do sistema:
 ![](http://img.pixady.com/2017/03/514807_diagrama_de_classes_460x493.png)
 
