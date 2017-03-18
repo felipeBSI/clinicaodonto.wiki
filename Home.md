@@ -1,5 +1,4 @@
-1.
-O Sistema de Gerenciamento de Clínica odontológica atende os Pacientes, que o utilizarão para marcar consultas e gerenciar seus agendamentos, os atendentes que irão marcar consultas para quem for pessoalmente ao consultório. Também atenderá os doutores que poderão checar suas consultas, o financeiro que manterá o “contas a pagar” e o estoquista que vai por sua vez gerenciar o estoque usando a ferramenta.
+1.O Sistema de Gerenciamento de Clínica odontológica atende os Pacientes, que o utilizarão para marcar consultas e gerenciar seus agendamentos, os atendentes que irão marcar consultas para quem for pessoalmente ao consultório. Também atenderá os doutores que poderão checar suas consultas, o financeiro que manterá o “contas a pagar” e o estoquista que vai por sua vez gerenciar o estoque usando a ferramenta.
 
 Esse software irá ajudar a automatizar e organizar os processos da empresa, impedindo que erros de marcação de horário ocorram, permitindo que pacientes não precisem ir até a clínica para marcar consultas, irá ajudar o financeiro a organizar as contas e pagamentos. O estoque terá maior controle de seus produtos e os médicos poderão organizar melhor seu tempo de acorda com as consultas que tem.
 
@@ -9,7 +8,7 @@ O Software será em plataforma web, onde os usuários de acordo com sua função
 
 2.Como descrito anteriormente, o sistema de gerenciamento da clinica odontológica será útil para facilitar na organização e agendamentos de consultas, controle dos agendamentos e também em uma distribuição melhor de consultas para os pacientes de acordo com a disponibilidade do doutor. Os usuários beneficiados pelo sistema serão: paciente, atendente, doutor, pessoa responsável pelo controle financeiro e também o departamento de estoque, responsável pelo estoque de produtos e materiais da clinica.
 
-**Aretafos**
+**Artefatos**
 Visão Geral:
 
 ![](http://img.pixady.com/2017/03/266825_visao_geral_460x420.png)
