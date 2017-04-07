@@ -20,7 +20,7 @@ Visão Geral:
 
 ![](http://img.pixady.com/2017/03/266825_visao_geral_460x420.png)
 
-Caso de Uso - Agendar Consulta:
+**Caso de Uso** - Agendar Consulta:
 ![](http://i.imgur.com/K5fPSNB.png)
 
 3.(Os diagramas "respondem" todos os tópicos)
