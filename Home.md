@@ -34,3 +34,6 @@ Diagrama Controller:
 Diagrama DAO:
 
 ![](http://img.pixady.com/2017/03/987611_dao_460x319.png)
+
+Diagrama de Atividades:
+![](http://i.imgur.com/swsA5NM.png)
