@@ -39,4 +39,4 @@ Diagrama de Atividades:
 ![](http://i.imgur.com/swsA5NM.png)
 
 Diagrama de Sequência:
-http://i.imgur.com/1yskvdp.png
+![](http://i.imgur.com/1yskvdp.png)
