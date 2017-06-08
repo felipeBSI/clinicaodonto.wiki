@@ -39,4 +39,5 @@ Diagrama de Atividades:
 ![](http://i.imgur.com/swsA5NM.png)
 
 Diagrama de Sequência:
+(Agendar Consulta)
 ![](http://i.imgur.com/1yskvdp.png)
