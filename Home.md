@@ -41,3 +41,6 @@ Diagrama de Atividades:
 Diagrama de Sequência:
 (Agendar Consulta)
 ![](http://i.imgur.com/1yskvdp.png)
+
+Diagrama de Objetos:
+![](http://i.imgur.com/mJn9DMc.png)
